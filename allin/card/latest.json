@@ -1,9 +1,9 @@
 {
- "generated_at_pt": "2026-11-29T12:31:46-08:00",
+ "generated_at_pt": "2026-11-29T12:33:21-08:00",
  "date_pt": "2026-11-29",
  "rule": "gold = WTA/NHL game, or NBA game where ALL_IN's side is the favorite (market >=50c), with ALL_IN beating the market by >=3c on that side. nba_fades = watch list of NBA games where ALL_IN's >=3c side is the underdog (<50c). fade_picks = the bettable version of each nba_fade: the FAVORITE side, with faded_side = the underdog.",
  "note": "Logged prices (ALL_IN and market) from the newest pre-start row, not live. Prices are win probability in cents for the listed side.",
- "logged_up_to_pt": "2026-11-29T12:31:34-08:00",
+ "logged_up_to_pt": "2026-11-29T12:33:02-08:00",
  "atp_excluded": 0,
  "games": [
   {
@@ -59,15 +59,15 @@
    "allin_side": "LAC",
    "opponent": "NE",
    "allin_side_is_home": true,
-   "allin_prob_c": 41.7,
+   "allin_prob_c": 38.0,
    "market_prob_c": 38.0,
-   "edge_c": 3.7,
+   "edge_c": 0.0,
    "gold": false,
    "fade": false,
-   "p_allin_home": 0.4171,
+   "p_allin_home": 0.3797,
    "p_market_home": 0.3797,
-   "row_logged_pt": "2026-11-29T08:19:51-08:00",
-   "layer": "EARLY(blend market+NM)"
+   "row_logged_pt": "2026-11-29T12:33:02-08:00",
+   "layer": "LATE(market only)"
   },
   {
    "league": "NFL",
@@ -80,15 +80,15 @@
    "allin_side": "ARI",
    "opponent": "WSH",
    "allin_side_is_home": true,
-   "allin_prob_c": 26.8,
-   "market_prob_c": 26.3,
-   "edge_c": 0.5,
+   "allin_prob_c": 27.5,
+   "market_prob_c": 27.5,
+   "edge_c": 0.0,
    "gold": false,
    "fade": false,
-   "p_allin_home": 0.268,
-   "p_market_home": 0.2634,
-   "row_logged_pt": "2026-11-29T08:19:51-08:00",
-   "layer": "EARLY(blend market+NM)"
+   "p_allin_home": 0.2745,
+   "p_market_home": 0.2745,
+   "row_logged_pt": "2026-11-29T12:33:02-08:00",
+   "layer": "LATE(market only)"
   },
   {
    "league": "NFL",
@@ -101,15 +101,15 @@
    "allin_side": "SF",
    "opponent": "SEA",
    "allin_side_is_home": true,
-   "allin_prob_c": 47.9,
-   "market_prob_c": 47.0,
-   "edge_c": 0.9,
+   "allin_prob_c": 48.1,
+   "market_prob_c": 48.1,
+   "edge_c": 0.0,
    "gold": false,
    "fade": false,
-   "p_allin_home": 0.4787,
-   "p_market_home": 0.4702,
-   "row_logged_pt": "2026-11-29T08:19:51-08:00",
-   "layer": "EARLY(blend market+NM)"
+   "p_allin_home": 0.4815,
+   "p_market_home": 0.4815,
+   "row_logged_pt": "2026-11-29T12:33:02-08:00",
+   "layer": "LATE(market only)"
   },
   {
    "league": "NBA",
@@ -253,9 +253,9 @@
    "edge_c": 1.6,
    "gold": false,
    "fade": false,
-   "p_allin_home": 0.7082,
-   "p_market_home": 0.692,
-   "row_logged_pt": "2026-11-29T08:19:51-08:00",
+   "p_allin_home": 0.708,
+   "p_market_home": 0.6915,
+   "row_logged_pt": "2026-11-29T12:33:02-08:00",
    "layer": "EARLY(blend market+NM)"
   },
   {
