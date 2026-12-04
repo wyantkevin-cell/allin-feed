@@ -1,9 +1,9 @@
 {
- "generated_at_pt": "2026-12-04T09:25:13-08:00",
+ "generated_at_pt": "2026-12-04T13:30:24-08:00",
  "date_pt": "2026-12-04",
  "rule": "gold = WTA/NHL game, or NBA game where ALL_IN's side is the favorite (market >=50c), with ALL_IN beating the market by >=3c on that side. nba_fades = watch list of NBA games where ALL_IN's >=3c side is the underdog (<50c). fade_picks = the bettable version of each nba_fade: the FAVORITE side, with faded_side = the underdog.",
  "note": "Logged prices (ALL_IN and market) from the newest pre-start row, not live. Prices are win probability in cents for the listed side.",
- "logged_up_to_pt": "2026-12-04T08:49:47-08:00",
+ "logged_up_to_pt": "2026-12-04T09:30:51-08:00",
  "atp_excluded": 0,
  "games": [
   {
@@ -24,7 +24,7 @@
    "fade": false,
    "p_allin_home": 0.8224,
    "p_market_home": 0.8,
-   "row_logged_pt": "2026-12-04T08:49:47-08:00",
+   "row_logged_pt": "2026-12-04T09:30:51-08:00",
    "layer": "EARLY(blend market+NM)"
   },
   {
@@ -38,14 +38,14 @@
    "allin_side": "ATL",
    "opponent": "PHI",
    "allin_side_is_home": true,
-   "allin_prob_c": 50.8,
-   "market_prob_c": 48.0,
-   "edge_c": 2.8,
+   "allin_prob_c": 51.4,
+   "market_prob_c": 48.7,
+   "edge_c": 2.7,
    "gold": false,
    "fade": false,
-   "p_allin_home": 0.5082,
-   "p_market_home": 0.4804,
-   "row_logged_pt": "2026-12-04T07:22:34-08:00",
+   "p_allin_home": 0.5144,
+   "p_market_home": 0.487,
+   "row_logged_pt": "2026-12-04T09:30:21-08:00",
    "layer": "EARLY(ratings+market)"
   },
   {
@@ -66,7 +66,7 @@
    "fade": false,
    "p_allin_home": 0.6429,
    "p_market_home": 0.6094,
-   "row_logged_pt": "2026-12-04T08:49:47-08:00",
+   "row_logged_pt": "2026-12-04T09:30:51-08:00",
    "layer": "EARLY(blend market+NM)"
   },
   {
@@ -80,14 +80,14 @@
    "allin_side": "SJ",
    "opponent": "NYI",
    "allin_side_is_home": false,
-   "allin_prob_c": 40.3,
-   "market_prob_c": 38.9,
-   "edge_c": 1.4,
+   "allin_prob_c": 41.0,
+   "market_prob_c": 39.8,
+   "edge_c": 1.2,
    "gold": false,
    "fade": false,
-   "p_allin_home": 0.5972,
-   "p_market_home": 0.6107,
-   "row_logged_pt": "2026-12-04T07:23:02-08:00",
+   "p_allin_home": 0.5896,
+   "p_market_home": 0.6021,
+   "row_logged_pt": "2026-12-04T09:30:30-08:00",
    "layer": "EARLY(ratings+market)"
   },
   {
@@ -108,7 +108,7 @@
    "fade": false,
    "p_allin_home": 0.8742,
    "p_market_home": 0.8579,
-   "row_logged_pt": "2026-12-04T08:49:47-08:00",
+   "row_logged_pt": "2026-12-04T09:30:51-08:00",
    "layer": "EARLY(blend market+NM)"
   },
   {
@@ -129,7 +129,7 @@
    "fade": false,
    "p_allin_home": 0.5666,
    "p_market_home": 0.5438,
-   "row_logged_pt": "2026-12-04T08:49:47-08:00",
+   "row_logged_pt": "2026-12-04T09:30:51-08:00",
    "layer": "EARLY(blend market+NM)"
   },
   {
@@ -150,7 +150,7 @@
    "fade": false,
    "p_allin_home": 0.7507,
    "p_market_home": 0.71,
-   "row_logged_pt": "2026-12-04T07:23:02-08:00",
+   "row_logged_pt": "2026-12-04T09:30:30-08:00",
    "layer": "EARLY(ratings+market)"
   },
   {
@@ -171,7 +171,7 @@
    "fade": false,
    "p_allin_home": 0.7731,
    "p_market_home": 0.7565,
-   "row_logged_pt": "2026-12-04T08:49:47-08:00",
+   "row_logged_pt": "2026-12-04T09:30:51-08:00",
    "layer": "EARLY(blend market+NM)"
   },
   {
@@ -192,7 +192,7 @@
    "fade": false,
    "p_allin_home": 0.3527,
    "p_market_home": 0.3501,
-   "row_logged_pt": "2026-12-04T07:23:02-08:00",
+   "row_logged_pt": "2026-12-04T09:30:30-08:00",
    "layer": "EARLY(ratings+market)"
   },
   {
@@ -206,14 +206,14 @@
    "allin_side": "SA",
    "opponent": "DAL",
    "allin_side_is_home": false,
-   "allin_prob_c": 76.6,
-   "market_prob_c": 74.6,
-   "edge_c": 2.1,
+   "allin_prob_c": 76.1,
+   "market_prob_c": 74.0,
+   "edge_c": 2.2,
    "gold": false,
    "fade": false,
-   "p_allin_home": 0.2335,
-   "p_market_home": 0.2545,
-   "row_logged_pt": "2026-12-04T07:22:34-08:00",
+   "p_allin_home": 0.2388,
+   "p_market_home": 0.2605,
+   "row_logged_pt": "2026-12-04T09:30:21-08:00",
    "layer": "EARLY(ratings+market)"
   },
   {
@@ -234,7 +234,7 @@
    "fade": false,
    "p_allin_home": 0.7199,
    "p_market_home": 0.641,
-   "row_logged_pt": "2026-12-04T07:23:02-08:00",
+   "row_logged_pt": "2026-12-04T09:30:30-08:00",
    "layer": "EARLY(ratings+market)"
   }
  ],
@@ -257,7 +257,7 @@
    "fade": false,
    "p_allin_home": 0.7507,
    "p_market_home": 0.71,
-   "row_logged_pt": "2026-12-04T07:23:02-08:00",
+   "row_logged_pt": "2026-12-04T09:30:30-08:00",
    "layer": "EARLY(ratings+market)"
   },
   {
@@ -278,7 +278,7 @@
    "fade": false,
    "p_allin_home": 0.7199,
    "p_market_home": 0.641,
-   "row_logged_pt": "2026-12-04T07:23:02-08:00",
+   "row_logged_pt": "2026-12-04T09:30:30-08:00",
    "layer": "EARLY(ratings+market)"
   }
  ],
