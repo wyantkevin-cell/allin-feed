@@ -1,36 +1,36 @@
 {
- "generated_at_pt": "2026-12-08T12:57:04-08:00",
+ "generated_at_pt": "2026-12-10T17:30:39-08:00",
  "definition": "Gold pick = ALL_IN EARLY probability beats market by >=3c on one side (earliest row logged >=60 min before start). ROI = flat 1 unit at morning market mid, before fees. exp_wins = sum of market prices. clv_c = mean close move toward ALL_IN side in cents.",
  "sports": {
   "NHL": {
    "all": {
-    "n": 159.0,
-    "w": 96.0,
-    "l": 63.0,
-    "roi": 11.5317,
-    "exp": 86.0478,
-    "clvn": 157.0,
-    "clv": 0.7434
+    "n": 166.0,
+    "w": 99.0,
+    "l": 67.0,
+    "roi": 9.6317,
+    "exp": 90.0348,
+    "clvn": 166.0,
+    "clv": 0.7501
    },
    "fav": {
-    "n": 102.0,
-    "w": 67.0,
-    "l": 35.0,
-    "roi": 8.9787,
-    "exp": 61.539,
-    "clvn": 100.0,
-    "clv": 1.031
+    "n": 107.0,
+    "w": 70.0,
+    "l": 37.0,
+    "roi": 8.2351,
+    "exp": 64.656,
+    "clvn": 107.0,
+    "clv": 0.9991
    },
    "dog": {
-    "n": 57.0,
+    "n": 59.0,
     "w": 29.0,
-    "l": 28.0,
-    "roi": 16.1001,
-    "exp": 24.5088,
-    "clvn": 57.0,
-    "clv": 0.2389
+    "l": 30.0,
+    "roi": 12.1645,
+    "exp": 25.3788,
+    "clvn": 59.0,
+    "clv": 0.2986
    },
-   "last_graded_start_utc": "2026-12-08T02:00Z"
+   "last_graded_start_utc": "2026-12-10T02:30Z"
   },
   "Tennis WTA": {
    "all": {
@@ -64,22 +64,22 @@
   },
   "Tennis ATP": {
    "all": {
-    "n": 55.0,
+    "n": 57.0,
     "w": 37.0,
-    "l": 18.0,
-    "roi": 9.032,
-    "exp": 34.0525,
-    "clvn": 55.0,
-    "clv": 1.1318
+    "l": 20.0,
+    "roi": 5.2063,
+    "exp": 35.2125,
+    "clvn": 57.0,
+    "clv": 0.9868
    },
    "fav": {
-    "n": 43.0,
+    "n": 45.0,
     "w": 30.0,
-    "l": 13.0,
-    "roi": 2.5663,
-    "exp": 28.965,
-    "clvn": 43.0,
-    "clv": 0.3721
+    "l": 15.0,
+    "roi": -1.9922,
+    "exp": 30.125,
+    "clvn": 45.0,
+    "clv": 0.2222
    },
    "dog": {
     "n": 12.0,
@@ -90,7 +90,7 @@
     "clvn": 12.0,
     "clv": 3.8542
    },
-   "last_graded_start_utc": "2026-11-22T17:00Z"
+   "last_graded_start_utc": "2026-12-09T18:30Z"
   },
   "NBA": {
    "all": {
@@ -120,7 +120,7 @@
     "clvn": 27.0,
     "clv": 2.0107
    },
-   "last_graded_start_utc": "2026-12-08T01:00Z"
+   "last_graded_start_utc": "2026-12-09T02:30Z"
   },
   "NFL": {
    "all": {
