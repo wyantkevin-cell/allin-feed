@@ -1,36 +1,36 @@
 {
- "generated_at_pt": "2026-12-15T17:33:47-08:00",
+ "generated_at_pt": "2026-12-16T08:46:14-08:00",
  "definition": "Gold pick = ALL_IN EARLY probability beats market by >=3c on one side (earliest row logged >=60 min before start). ROI = flat 1 unit at morning market mid, before fees. exp_wins = sum of market prices. clv_c = mean close move toward ALL_IN side in cents.",
  "sports": {
   "NHL": {
    "all": {
-    "n": 189.0,
-    "w": 116.0,
-    "l": 73.0,
-    "roi": 12.3451,
-    "exp": 103.0704,
-    "clvn": 189.0,
-    "clv": 0.8754
+    "n": 195.0,
+    "w": 120.0,
+    "l": 75.0,
+    "roi": 12.8758,
+    "exp": 106.455,
+    "clvn": 195.0,
+    "clv": 0.9282
    },
    "fav": {
-    "n": 125.0,
-    "w": 84.0,
-    "l": 41.0,
-    "roi": 11.0976,
-    "exp": 75.6994,
-    "clvn": 125.0,
-    "clv": 1.1525
+    "n": 129.0,
+    "w": 86.0,
+    "l": 43.0,
+    "roi": 10.2572,
+    "exp": 78.1781,
+    "clvn": 129.0,
+    "clv": 1.1643
    },
    "dog": {
-    "n": 64.0,
-    "w": 32.0,
+    "n": 66.0,
+    "w": 34.0,
     "l": 32.0,
-    "roi": 14.7814,
-    "exp": 27.371,
-    "clvn": 64.0,
-    "clv": 0.3344
+    "roi": 17.994,
+    "exp": 28.2769,
+    "clvn": 66.0,
+    "clv": 0.4668
    },
-   "last_graded_start_utc": "2026-12-15T03:00Z"
+   "last_graded_start_utc": "2026-12-16T02:30Z"
   },
   "Tennis WTA": {
    "all": {
@@ -120,7 +120,7 @@
     "clvn": 28.0,
     "clv": 2.1354
    },
-   "last_graded_start_utc": "2026-12-15T03:00Z"
+   "last_graded_start_utc": "2026-12-16T04:00Z"
   },
   "NFL": {
    "all": {
@@ -180,7 +180,7 @@
     "clvn": 2.0,
     "clv": -0.74
    },
-   "last_graded_start_utc": "2026-12-12T20:00Z"
+   "last_graded_start_utc": "2026-12-16T02:00Z"
   }
  }
 }
