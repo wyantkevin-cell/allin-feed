@@ -1,36 +1,36 @@
 {
- "generated_at_pt": "2026-12-19T21:02:02-08:00",
+ "generated_at_pt": "2026-12-21T08:27:22-08:00",
  "definition": "Gold pick = ALL_IN EARLY probability beats market by >=3c on one side (earliest row logged >=60 min before start). ROI = flat 1 unit at morning market mid, before fees. exp_wins = sum of market prices. clv_c = mean close move toward ALL_IN side in cents.",
  "sports": {
   "NHL": {
    "all": {
-    "n": 207.0,
-    "w": 128.0,
-    "l": 79.0,
-    "roi": 12.9977,
-    "exp": 113.3903,
-    "clvn": 207.0,
-    "clv": 0.9346
+    "n": 211.0,
+    "w": 130.0,
+    "l": 81.0,
+    "roi": 12.4948,
+    "exp": 115.5694,
+    "clvn": 211.0,
+    "clv": 0.9221
    },
    "fav": {
-    "n": 138.0,
-    "w": 93.0,
-    "l": 45.0,
-    "roi": 11.4519,
-    "exp": 83.7151,
-    "clvn": 138.0,
-    "clv": 1.1738
+    "n": 141.0,
+    "w": 95.0,
+    "l": 46.0,
+    "roi": 11.5336,
+    "exp": 85.4474,
+    "clvn": 141.0,
+    "clv": 1.1508
    },
    "dog": {
-    "n": 69.0,
+    "n": 70.0,
     "w": 35.0,
-    "l": 34.0,
-    "roi": 16.0894,
-    "exp": 29.6752,
-    "clvn": 69.0,
-    "clv": 0.4562
+    "l": 35.0,
+    "roi": 14.431,
+    "exp": 30.122,
+    "clvn": 70.0,
+    "clv": 0.4614
    },
-   "last_graded_start_utc": "2026-12-19T18:00Z"
+   "last_graded_start_utc": "2026-12-20T03:00Z"
   },
   "Tennis WTA": {
    "all": {
@@ -94,22 +94,22 @@
   },
   "NBA": {
    "all": {
-    "n": 121.0,
-    "w": 70.0,
+    "n": 122.0,
+    "w": 71.0,
     "l": 51.0,
-    "roi": -9.9051,
-    "exp": 75.5287,
-    "clvn": 121.0,
-    "clv": 0.4845
+    "roi": -9.2425,
+    "exp": 76.1137,
+    "clvn": 122.0,
+    "clv": 0.4806
    },
    "fav": {
-    "n": 92.0,
-    "w": 64.0,
+    "n": 93.0,
+    "w": 65.0,
     "l": 28.0,
-    "roi": 0.2759,
-    "exp": 64.3616,
-    "clvn": 92.0,
-    "clv": 0.0635
+    "roi": 1.0357,
+    "exp": 64.9466,
+    "clvn": 93.0,
+    "clv": 0.0628
    },
    "dog": {
     "n": 29.0,
@@ -120,26 +120,26 @@
     "clvn": 29.0,
     "clv": 1.8203
    },
-   "last_graded_start_utc": "2026-12-19T01:00Z"
+   "last_graded_start_utc": "2026-12-20T02:00Z"
   },
   "NFL": {
    "all": {
-    "n": 38.0,
-    "w": 23.0,
+    "n": 39.0,
+    "w": 24.0,
     "l": 15.0,
-    "roi": 1.6158,
-    "exp": 21.6385,
-    "clvn": 38.0,
-    "clv": 2.2671
+    "roi": 3.8739,
+    "exp": 22.1657,
+    "clvn": 39.0,
+    "clv": 2.4597
    },
    "fav": {
-    "n": 25.0,
-    "w": 19.0,
+    "n": 26.0,
+    "w": 20.0,
     "l": 6.0,
-    "roi": 12.0744,
-    "exp": 16.8369,
-    "clvn": 25.0,
-    "clv": 1.3524
+    "roi": 15.0592,
+    "exp": 17.3641,
+    "clvn": 26.0,
+    "clv": 1.6765
    },
    "dog": {
     "n": 13.0,
@@ -150,7 +150,7 @@
     "clvn": 13.0,
     "clv": 4.0262
    },
-   "last_graded_start_utc": "2026-12-18T01:15Z"
+   "last_graded_start_utc": "2026-12-20T01:20Z"
   },
   "CFB": {
    "all": {
@@ -180,7 +180,7 @@
     "clvn": 3.0,
     "clv": 2.0567
    },
-   "last_graded_start_utc": "2026-12-19T17:00Z"
+   "last_graded_start_utc": "2026-12-20T00:30Z"
   }
  }
 }
