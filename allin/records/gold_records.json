@@ -1,5 +1,5 @@
 {
- "generated_at_pt": "2026-12-23T18:51:54-08:00",
+ "generated_at_pt": "2026-12-24T13:56:09-08:00",
  "definition": "Gold pick = ALL_IN EARLY probability beats market by >=3c on one side (earliest row logged >=60 min before start). ROI = flat 1 unit at morning market mid, before fees. exp_wins = sum of market prices. clv_c = mean close move toward ALL_IN side in cents.",
  "sports": {
   "NHL": {
@@ -94,33 +94,33 @@
   },
   "NBA": {
    "all": {
-    "n": 129.0,
-    "w": 75.0,
+    "n": 134.0,
+    "w": 80.0,
     "l": 54.0,
-    "roi": -8.448,
-    "exp": 79.9537,
-    "clvn": 129.0,
-    "clv": 0.4622
+    "roi": -5.9484,
+    "exp": 83.2237,
+    "clvn": 133.0,
+    "clv": 0.5724
    },
    "fav": {
-    "n": 98.0,
-    "w": 68.0,
+    "n": 102.0,
+    "w": 72.0,
     "l": 30.0,
-    "roi": 0.9505,
-    "exp": 68.0466,
-    "clvn": 98.0,
-    "clv": 0.0443
+    "roi": 2.6086,
+    "exp": 70.8616,
+    "clvn": 102.0,
+    "clv": 0.2043
    },
    "dog": {
-    "n": 31.0,
-    "w": 7.0,
+    "n": 32.0,
+    "w": 8.0,
     "l": 24.0,
-    "roi": -38.1594,
-    "exp": 11.9071,
+    "roi": -33.2238,
+    "exp": 12.3621,
     "clvn": 31.0,
     "clv": 1.7835
    },
-   "last_graded_start_utc": "2026-12-23T03:30Z"
+   "last_graded_start_utc": "2026-12-24T03:30Z"
   },
   "NFL": {
    "all": {
@@ -180,7 +180,7 @@
     "clvn": 3.0,
     "clv": 2.0567
    },
-   "last_graded_start_utc": "2026-12-23T01:30Z"
+   "last_graded_start_utc": "2026-12-24T02:00Z"
   }
  }
 }
