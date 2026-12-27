@@ -1,5 +1,5 @@
 {
- "generated_at_pt": "2026-12-25T19:49:02-08:00",
+ "generated_at_pt": "2026-12-27T07:47:42-08:00",
  "definition": "Gold pick = ALL_IN EARLY probability beats market by >=3c on one side (earliest row logged >=60 min before start). ROI = flat 1 unit at morning market mid, before fees. exp_wins = sum of market prices. clv_c = mean close move toward ALL_IN side in cents.",
  "sports": {
   "NHL": {
@@ -94,22 +94,22 @@
   },
   "NBA": {
    "all": {
-    "n": 134.0,
+    "n": 135.0,
     "w": 80.0,
-    "l": 54.0,
-    "roi": -5.9484,
-    "exp": 83.2237,
-    "clvn": 134.0,
-    "clv": 0.5607
+    "l": 55.0,
+    "roi": -6.645,
+    "exp": 83.8087,
+    "clvn": 135.0,
+    "clv": 0.5269
    },
    "fav": {
-    "n": 102.0,
+    "n": 103.0,
     "w": 72.0,
-    "l": 30.0,
-    "roi": 2.6086,
-    "exp": 70.8616,
-    "clvn": 102.0,
-    "clv": 0.2043
+    "l": 31.0,
+    "roi": 1.6124,
+    "exp": 71.4466,
+    "clvn": 103.0,
+    "clv": 0.1635
    },
    "dog": {
     "n": 32.0,
@@ -120,17 +120,17 @@
     "clvn": 32.0,
     "clv": 1.6966
    },
-   "last_graded_start_utc": "2026-12-25T17:00Z"
+   "last_graded_start_utc": "2026-12-26T18:00Z"
   },
   "NFL": {
    "all": {
-    "n": 47.0,
+    "n": 48.0,
     "w": 27.0,
-    "l": 20.0,
-    "roi": -1.3206,
-    "exp": 26.5427,
-    "clvn": 47.0,
-    "clv": 1.4943
+    "l": 21.0,
+    "roi": -3.3764,
+    "exp": 26.8585,
+    "clvn": 48.0,
+    "clv": 1.524
    },
    "fav": {
     "n": 30.0,
@@ -142,15 +142,15 @@
     "clv": 0.8023
    },
    "dog": {
-    "n": 17.0,
+    "n": 18.0,
     "w": 5.0,
-    "l": 12.0,
-    "roi": -21.6197,
-    "exp": 6.4634,
-    "clvn": 17.0,
-    "clv": 2.7153
+    "l": 13.0,
+    "roi": -25.9741,
+    "exp": 6.7792,
+    "clvn": 18.0,
+    "clv": 2.7267
    },
-   "last_graded_start_utc": "2026-12-25T01:15Z"
+   "last_graded_start_utc": "2026-12-26T01:15Z"
   },
   "CFB": {
    "all": {
@@ -180,7 +180,7 @@
     "clvn": 3.0,
     "clv": 2.0567
    },
-   "last_graded_start_utc": "2026-12-25T00:00Z"
+   "last_graded_start_utc": "2026-12-26T17:00Z"
   }
  }
 }
